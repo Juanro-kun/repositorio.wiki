@@ -108,6 +108,4 @@ Recordá que podés iniciar sesión con una de las cuentas preconfiguradas:
 📧 `cliente@cliente.com`  
 🔐 `cliente123`
 
----
 
-¿Querés que continúe ahora con la sección **Estructura del Proyecto** o preferís otra?
